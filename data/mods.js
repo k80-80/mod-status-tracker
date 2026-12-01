@@ -1,6 +1,6 @@
 window.MOD_TRACKER_DATA = {
-  "board": "Mod Status Tracker (✅ October 27, 2026)",
-  "patchDate": "2026-10-27",
+  "board": "Mod Status Tracker (✅ December 01, 2026)",
+  "patchDate": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "customFields": [
     {
@@ -31,7 +31,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T10:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/SimU_Logo.png"
     },
     {
@@ -44,7 +44,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T12:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/All Hours.png"
     },
     {
@@ -69,7 +69,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-09-29T12:30:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Custom Uniforms.png"
     },
     {
@@ -81,7 +81,7 @@ window.MOD_TRACKER_DATA = {
         "Mod Type": "Other"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/All In One.png"
     },
       {
@@ -93,7 +93,7 @@ window.MOD_TRACKER_DATA = {
         "Mod Type": "Other"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/BGC.png"
     },
     {
@@ -119,7 +119,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T12:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Noteworthy Notebook.png"
     },
     {
@@ -158,7 +158,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Home & Hobbies Aspiration Category.png"
     },
     {
@@ -171,7 +171,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/HHC.png"
     },
     {
@@ -197,7 +197,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Saturday Solutions.png"
     },
     {
@@ -236,7 +236,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Travel Writer.png"
     },
     {
@@ -249,7 +249,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Afterschool Activities.png"
     },
     {
@@ -262,7 +262,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Write Books Overhaul.png"
     },
     {
@@ -366,7 +366,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-10T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/3D Modeler.png"
     },
     {
@@ -444,7 +444,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-04T13:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Simoleonz Side Hustlez.png"
     },
     {
@@ -457,7 +457,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-10T22:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/World Rename.png"
     },
     {
@@ -470,7 +470,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-11T14:00:00.230Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Retail Pack.png"
     },
     {
@@ -561,7 +561,7 @@ window.MOD_TRACKER_DATA = {
         "Last Updated": "2026-11-09T15:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": true,
+      "recent": false,
       "icon": "icons/Call Me Maybe.png"
     },
     {
