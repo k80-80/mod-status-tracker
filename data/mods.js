@@ -1,7 +1,7 @@
 window.MOD_TRACKER_DATA = {
   "board": "Mod Status Tracker (✅ October 27, 2026)",
   "patchDate": "2026-10-27",
-  "snapshotDate": "2026-11-27",
+  "snapshotDate": "2026-12-01",
   "customFields": [
     {
       "name": "Last Updated",
@@ -207,10 +207,10 @@ window.MOD_TRACKER_DATA = {
         "Mod Type": "Career Mod",
         "Mod Status": "Free",
         "Published": "2024-07-09T22:00:00.000Z",
-        "Last Updated": "2026-07-15T23:00:00.000Z"
+        "Last Updated": "2026-12-01T00:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": false,
+      "recent": true,
       "icon": "icons/Comic Creator.png"
     },
     {
