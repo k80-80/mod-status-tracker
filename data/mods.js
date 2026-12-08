@@ -233,10 +233,10 @@ window.MOD_TRACKER_DATA = {
         "Mod Type": "Career Mod",
         "Mod Status": "Free",
         "Published": "2026-04-12T11:00:00.000Z",
-        "Last Updated": "2026-11-11T23:00:00.000Z"
+        "Last Updated": "2026-12-08T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": false,
+      "recent": true,
       "icon": "icons/Travel Writer.png"
     },
     {
