@@ -1,7 +1,7 @@
 window.MOD_TRACKER_DATA = {
   "board": "Mod Status Tracker (✅ December 01, 2026)",
   "patchDate": "2026-12-01",
-  "snapshotDate": "2026-12-01",
+  "snapshotDate": "2026-12-08",
   "customFields": [
     {
       "name": "Last Updated",
@@ -52,7 +52,7 @@ window.MOD_TRACKER_DATA = {
       "description": "[Download](https://www.patreon.com/posts/midnitetech-121729961)",
       "fields": {
         "Published": "2025-02-07T22:00:00.000Z",
-        "Last Updated": "2026-11-27T14:00:00.000Z",
+        "Last Updated": "2026-12-08T14:00:00.000Z",
         "Mod Type": "Other"
       },
       "status": "Compatible",
