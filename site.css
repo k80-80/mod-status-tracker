@@ -1,0 +1,67 @@
+:root { --site: #6b7ba3; --site-head: "SimsHeadline", Arial, sans-serif; --card-bg: #fffefa; }
+body.dark { --card-bg: #21323a; }
+
+body { margin: 0; background: var(--paper) url("site_images/background.webp") center / cover no-repeat fixed; color: var(--ink); }
+body.dark { background-image: none; }
+
+.site-hero { height: 204px; background: #a9c3d6 url("site_images/header.webp") center / cover no-repeat; }
+.hero-inner { position: relative; width: 1296px; max-width: calc(100% - 40px); height: 100%; margin: 0 auto; }
+.site-hero a { text-decoration: none; }
+.hero-logo { position: absolute; left: 0; top: 21px; width: 381px; height: 68px; border-radius: 999px; }
+.hero-logo img { position: absolute; left: -9px; top: -9px; width: 399px; height: auto; max-width: none; margin: 0; }
+.hero-pills { position: absolute; right: 0; top: 21px; display: flex; gap: 11px; }
+.hero-pills a { display: grid; place-items: center; width: 139px; height: 38px; border-radius: 999px; background: #fff;
+  color: var(--site); font: 16.7px var(--site-head); white-space: nowrap; box-shadow: 0 4px 10px rgba(48, 66, 84, 0.3); }
+.hero-pills a:hover, .hero-logo:hover img, .back-pill:hover img { filter: brightness(0.97); }
+.hero-social { position: absolute; right: 0; top: 140px; display: flex; align-items: center; gap: 5px; height: 33px; }
+.hero-social img { display: block; height: 22px; width: auto; margin: 0; }
+.hero-social a:nth-child(2) img { height: 33px; }
+.hero-social a:nth-child(5) img { height: 25px; }
+
+.page-bar { position: relative; width: 1296px; max-width: calc(100% - 40px); height: 0; margin: 0 auto; z-index: 2; }
+.back-pill { position: absolute; left: 41px; top: 26px; display: block; width: 111px; height: 33px; }
+.back-pill img { display: block; width: 111px; height: 33px; margin: 0; }
+.page-bar .masthead-tools { position: absolute; right: 0; top: 26px; bottom: auto; display: flex; gap: 8px; }
+.theme-toggle, .translate-toggle { padding: 6px 14px; border: 0; border-radius: 999px; background: #fff; color: var(--site);
+  font: 14px var(--site-head); box-shadow: 0 3px 8px rgba(48, 66, 84, 0.25); }
+body.dark .theme-toggle, body.dark .translate-toggle { background: var(--card-bg); color: var(--ink); }
+
+main { padding-top: 15px; padding-bottom: 50px; }
+.intro h2 { color: var(--site); font-family: var(--site-head); font-size: 36px; line-height: 1.2; margin: 0 0 10px; }
+body.dark .intro h2 { color: var(--blue); }
+button { background: var(--site); border-radius: 6px; }
+.patch { background: var(--site); border-radius: 14px; box-shadow: 0 4px 12px rgba(48, 66, 84, 0.2); }
+.stat { border-top-color: var(--site); border-radius: 14px; background: var(--card-bg); box-shadow: 0 4px 12px rgba(48, 66, 84, 0.15); }
+.stat strong { color: var(--site); }
+.filters { border: 0; border-radius: 22px; background: var(--card-bg); box-shadow: 0 6px 16px rgba(48, 66, 84, 0.18); }
+.cards { gap: 18px; }
+.card { border: 0; border-radius: 22px; box-shadow: 0 6px 16px rgba(48, 66, 84, 0.22); }
+.card-heading .title { color: var(--site); }
+.resources { padding: 6px 24px 14px; border: 0; border-radius: 22px; background: var(--card-bg); box-shadow: 0 6px 16px rgba(48, 66, 84, 0.18); }
+.resources > h2 { color: var(--site); }
+.resources details:last-child { border-bottom: 0; }
+body.dark .patch { background: #365c6c; }
+body.dark .stat strong, body.dark .card-heading .title, body.dark .resources > h2 { color: var(--blue); }
+
+.site-footer { display: block; max-width: none; margin: 30px 0 0; padding: 0; border: 0; line-height: 0; background: #e3ecf4; }
+.site-footer img { display: block; width: 100%; height: auto; margin: 0; }
+
+@media (max-width: 1000px) {
+  .site-hero { height: auto; padding: 16px 12px 20px; }
+  .hero-inner { display: flex; flex-direction: column; align-items: center; gap: 16px; width: auto; max-width: none; }
+  .hero-logo, .hero-pills, .hero-social { position: relative; left: auto; right: auto; top: auto; transform: none; }
+  .hero-logo { flex: none; }
+  .hero-pills { flex-wrap: wrap; justify-content: center; }
+  .page-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; height: auto; margin-top: 18px; }
+  .back-pill, .page-bar .masthead-tools { position: relative; left: auto; right: auto; top: auto; }
+  main { padding-top: 14px; }
+}
+@media (max-width: 650px) {
+  .hero-pills { gap: 8px; }
+  .hero-pills a { width: auto; padding: 0 14px; font-size: 15px; }
+  .page-bar .masthead-tools { position: static; justify-content: center; }
+  .intro h2 { font-size: 30px; }
+}
+@media (max-width: 420px) {
+  .hero-logo { transform: scale(0.8); margin: -7px 0; }
+}
