@@ -1,7 +1,7 @@
 window.MOD_TRACKER_DATA = {
   "board": "Mod Status Tracker (✅ December 01, 2026)",
   "patchDate": "2026-12-10",
-  "snapshotDate": "2026-12-08",
+  "snapshotDate": "2026-12-15",
   "customFields": [
     {
       "name": "Last Updated",
@@ -363,10 +363,10 @@ window.MOD_TRACKER_DATA = {
         "Mod Type": "Career Mod",
         "Mod Status": "Free",
         "Published": "2026-07-08T22:00:00.000Z",
-        "Last Updated": "2026-11-10T23:00:00.000Z"
+        "Last Updated": "2026-12-15T23:00:00.000Z"
       },
       "status": "Compatible",
-      "recent": false,
+      "recent": true,
       "icon": "icons/3D Modeler.png"
     },
     {
