@@ -1,7 +1,7 @@
 window.MOD_TRACKER_DATA = {
-  "board": "Mod Status Tracker (✅ December 01, 2026)",
-  "patchDate": "2026-12-10",
-  "snapshotDate": "2026-12-15",
+  "board": "Mod Status Tracker (✅ December 16, 2026)",
+  "patchDate": "2026-12-16",
+  "snapshotDate": "2026-12-16",
   "customFields": [
     {
       "name": "Last Updated",
